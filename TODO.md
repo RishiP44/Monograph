@@ -1,0 +1,10 @@
+- [x] Basic CLI setup with menu selection.
+- [x] Multi-line paste support in terminal.
+- [x] HTML wrapping logic for all 8 sections.
+- [x] User-friendly README instructions for non-coders.
+- [x] Final check against provided sample HTML.
+- [ ] Refactor codebase into modular files (core logic vs. UI).
+- [ ] Improve Admission Requirements sub-header detection.
+- [ ] Robust URL wrapping with truncated URL detection.
+- [ ] Create shared formatting core for CLI and Web versions.
+- [ ] Implement detailed syntax validation and error reporting.

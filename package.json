@@ -1,0 +1,11 @@
+{
+  "name": "monograph-formatter",
+  "version": "1.0.0",
+  "description": "Simple CLI tool for Monograph HTML formatting",
+  "main": "monograph_cli.js",
+  "scripts": {
+    "start": "node monograph_cli.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monograph HTML Formatter</title>
+    <style>
+        :root {
+            --primary: #006b3f; /* Algonquin Green */
+            --bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --text: #333;
+            --border: #ddd;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .input-section, .output-section {
+            display: flex;
+            flex-direction: column;
+            background: var(--card-bg);
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            padding: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: var(--primary);
+            font-size: 1.2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        textarea {
+            flex: 1;
+            resize: none;
+            padding: 10px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 14px;
+            background: #fdfdfd;
+        }
+
+        .output-container {
+            flex: 1;
+            overflow-y: auto;
+            padding-right: 5px;
+        }
+
+        .section-card {
+            margin-bottom: 20px;
+            border: 1px solid #eee;
+            border-radius: 4px;
+            padding: 10px;
+        }
+
+        .section-header {
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: flex;
+            justify-content: space-between;
+            background: #f4f4f4;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+
+        pre {
+            background: #272822;
+            color: #f8f8f2;
+            padding: 10px;
+            border-radius: 4px;
+            white-space: pre-wrap;
+            font-size: 12px;
+            margin: 0;
+        }
+
+        .copy-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 3px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 11px;
+        }
+
+        .copy-btn:hover {
+            opacity: 0.9;
+        }
+
+        .controls {
+            margin-bottom: 10px;
+            display: flex;
+            gap: 10px;
+        }
+
+        select {
+            padding: 5px;
+            border-radius: 4px;
+            border: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Monograph HTML Formatter</h1>
+</header>
+
+<main>
+    <section class="input-section">
+        <h2>
+            Paste Raw Text Here
+            <button class="copy-btn" onclick="document.getElementById('rawInput').value = ''">Clear</button>
+        </h2>
+        <div class="controls">
+            <label>Program Type:</label>
+            <select id="progType">
+                <option value="standard">Standard</option>
+                <option value="coop">Co-op</option>
+                <option value="degree">Degree</option>
+                <option value="bit">BIT (Degree)</option>
+            </select>
+        </div>
+        <textarea id="rawInput" placeholder="Paste Wingraph/Genesis text here..."></textarea>
+    </section>
+
+    <section class="output-section">
+        <h2>
+            Formatted HTML
+            <button class="copy-btn" onclick="copyAll()">Copy All HTML</button>
+        </h2>
+        <div class="output-container" id="output">
+            <div style="color: #666; font-style: italic; padding: 20px;">
+                Enter text on the left to generate HTML sections...
+            </div>
+        </div>
+    </section>
+</main>
+
+<script>
+    const input = document.getElementById('rawInput');
+    const output = document.getElementById('output');
+    const progType = document.getElementById('progType');
+
+    input.addEventListener('input', format);
+    progType.addEventListener('change', format);
+
+    function format() {
+        const text = input.value.trim();
+        if (!text) {
+            output.innerHTML = '<div style="color: #666; font-style: italic; padding: 20px;">Enter text on the left...</div>';
+            return;
+        }
+
+        const sections = parseSections(text);
+        renderSections(sections);
+    }
+
+    function parseSections(text) {
+        // Simple splitter based on known headers
+        const headers = [
+            "Description",
+            "Admission Requirements",
+            "FEE Expenses",
+            "Application Information",
+            "Employment Opportunities",
+            "Additional Information",
+            "CO-OP INFORMATION",
+            "Learning Outcomes"
+        ];
+
+        let parsed = {};
+        let currentHeader = "Title"; // Start with title/intro
+        let currentContent = [];
+
+        const lines = text.split('\n');
+        
+        lines.forEach(line => {
+            const cleanLine = line.trim();
+            const foundHeader = headers.find(h => cleanLine.toUpperCase().startsWith(h.toUpperCase()));
+            
+            if (foundHeader && cleanLine.length < 50) { // Likely a header
+                if (currentHeader) parsed[currentHeader] = currentContent.join('\n').trim();
+                currentHeader = foundHeader;
+                currentContent = [];
+            } else {
+                currentContent.push(line);
+            }
+        });
+        
+        // Push last section
+        if (currentHeader) parsed[currentHeader] = currentContent.join('\n').trim();
+
+        return parsed;
+    }
+
+    function renderSections(sections) {
+        output.innerHTML = '';
+        Object.entries(sections).forEach(([header, content]) => {
+            const html = convertToHTML(header, content);
+            const card = document.createElement('div');
+            card.className = 'section-card';
+            card.innerHTML = `
+                <div class="section-header">
+                    <span>${header}</span>
+                    <button class="copy-btn" onclick="copyText(this)">Copy Section</button>
+                </div>
+                <pre>${html}</pre>
+            `;
+            output.appendChild(card);
+        });
+    }
+
+    function convertToHTML(header, content) {
+        if (!content) return '';
+        
+        let lines = content.split('\n').map(l => l.trim()).filter(l => l !== '');
+        let formatted = '';
+
+        const type = progType.value;
+
+        switch(header) {
+            case "Description":
+                lines.forEach((l, i) => {
+                    if (i === 0) {
+                        formatted += `<P><STRONG>${l}</STRONG></P>\n`;
+                    } else {
+                        formatted += `<P>${l}</P>\n`;
+                    }
+                });
+                break;
+
+            case "Admission Requirements":
+                let inList = false;
+                lines.forEach(l => {
+                    if (l.includes("Eligibility")) {
+                        if (inList) { formatted += "</UL>\n"; inList = false; }
+                        formatted += `<H3>${l}</H3>\n`;
+                    } else if (l.startsWith('●') || l.startsWith('-') || l.startsWith('•')) {
+                        if (!inList) { formatted += "<UL>\n"; inList = true; }
+                        formatted += `  <LI>${l.substring(1).trim()}</LI>\n`;
+                    } else {
+                        if (inList) { formatted += "</UL>\n"; inList = false; }
+                        formatted += `<P>${l}</P>\n`;
+                    }
+                });
+                if (inList) formatted += "</UL>\n";
+                break;
+
+            case "Learning Outcomes":
+                formatted += `<P>${lines[0]}</P>\n<OL>\n`;
+                lines.slice(1).forEach(l => {
+                    const clean = l.replace(/^\d+\.\s*/, '').trim();
+                    formatted += `  <LI>${clean}</LI>\n`;
+                });
+                formatted += `</OL>`;
+                break;
+
+            case "Application Information":
+                formatted += `<H3>${lines[0]}</H3>\n`;
+                lines.slice(1).forEach(l => {
+                    formatted += `<P>${l}</P>\n`;
+                });
+                break;
+
+            case "CO-OP INFORMATION":
+                formatted += `<P><STRONG>CO-OP INFORMATION </STRONG><BR>\n`;
+                formatted += lines.join(' ') + `</P>`;
+                break;
+
+            default:
+                lines.forEach(l => {
+                    formatted += `<P>${l}</P>\n`;
+                });
+        }
+
+        // Apply Global Rules
+        if (header === "Title" && type === "coop") {
+            formatted = formatted.replace("</P>", " (Co-op and Non Co-op Version)</P>");
+        }
+        if (header === "Title" && (type === "degree" || type === "bit")) {
+            formatted = formatted.replace("</P>", " (Honours) (Co-op)</P>");
+        }
+
+        return formatted.trim();
+    }
+
+    function copyText(btn) {
+        const text = btn.parentElement.nextElementSibling.innerText;
+        navigator.clipboard.writeText(text);
+        const originalText = btn.innerText;
+        btn.innerText = 'Copied!';
+        setTimeout(() => btn.innerText = originalText, 1500);
+    }
+
+    function copyAll() {
+        const allPre = Array.from(output.querySelectorAll('pre')).map(p => p.innerText).join('\n\n');
+        navigator.clipboard.writeText(allPre);
+        alert('All HTML sections copied to clipboard!');
+    }
+</script>
+
+</body>
+</html>

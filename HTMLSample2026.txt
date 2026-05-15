@@ -1,0 +1,276 @@
+Publishing to Web Process
+Once the Departments, Jody, the RO (Admissions) have reviewed their programs as part of the digital
+ACR and all changes have been inputted into Genesis, the HTML coding can then start.
+●
+
+●
+
+●
+
+Download the Monographs by Department and upload by department into Wingraph. Make
+sure you have the right year selected before importing. Also keep an eye on the number of
+programs that download per department. This will give you a good sense if the download
+worked properly.
+Full Wingraph coding format available in the Coding Template Document.
+o CO-OPS
+▪ Add (Co-op and Non Co-op Version) to the title
+▪ You will only code either the 03 or the 01 version for the co-ops. Most are the
+03 but there is about 10 programs where you go the 01. You code the program
+they apply to on OCAS. Looking at current website or last year’s monograph is a
+good starting point if your not sure.
+o If the 01 is the one published you need to migrate over the Co-op Prep Course GEP1001
+and the Co-op Placements. You will see it in the 03
+o OTHER NOTES
+▪ Pathways require you to add the full title as well.
+▪ Degrees require (Honours) in the title as well as (Co-op)
+▪ Ensure the credential for Degrees is either Honours Degree or Degree
+▪ When in doubt you can always look at last year’s monograph
+For PM - Spot check various programs to ensure there are no issues.
+Common issues: wrong URL, wrong school or area of interest, spot check the coding sometimes
+the HTML is not fully completed which causes issues.
+o BIT and Y versions do not get formatted to web.
+o BIT (Bachelor of Information Technology) exports as a Diploma must be changed to
+Degrees
+o All Degrees should be reviewed since they often come out with the wrong credential
+most should be honours degress accept the partnership degrees and the engineering
+degree.
+o 1915X02 needs to be downloaded on it’s own only part-time program that needs a
+separate download.
+o Here is a list of programs with known special elective groups (these programs need to
+be manually reviewed/updated every year). We will do our past to keep track but I will
+also leave it with Academic Development to keep track of this during ACR. Ideally once
+Thesis is live we won’t have to worry about these unique circumstances.
+▪ Electrical Engineering Technician
+▪ Electrical Engineering Technology
+▪ Social Service Worker
+▪ Bachelor of Culinary Arts and Food Science
+▪ Developmental Service Worker (0436A) – Review web has a solution in place
+
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+
+Advertising & Marketing Management (1456X) – Elective Select 1 needs to be
+divided into 5. Use last year’s monograph to correct.
+Film and Media Production
+Business – Accounting
+Bachelor of Technology (Business Systems Development)
+Computer Engineering Technology Technology – Computing Science
+Culinary Management (0354X) – review, web has a solution in place.
+Business Administration (0216G, 0216L, 0216E) – review just in case.
+Hospitality – Hotel and Restaurant Management (0208X) – review, web has a
+solution in place
+B.S (Building Science) (1512X) Electives need to be divided out into 2 groups.
+
+Monograph HTML Sample:
+
+Description
+<P><STRONG>Choose a career in promoting health, restoring function and improving quality of
+life.</STRONG></P>
+<P>The two-year Occupational Therapist Assistant and Physiotherapist Assistant Ontario College Diploma program
+equips you with the knowledge and skills to work alongside an Occupational Therapist and/or Physiotherapist with
+the goal of helping individuals to overcome movement limitations and perform their daily activities with
+independence. Occupational Therapist Assistants and Physiotherapist Assistants play vital supporting roles in the
+assessment, planning and implementation of therapeutic care across a variety of healthcare environments. The
+versatile set of skills learned and applied throughout the program are becoming increasingly valuable as the
+demand for both healthcare and rehabilitation services continue to grow. </P>
+<P>Through classroom theory, group activities, practical labs, and clinical experience, you prepare to work with
+individuals of all ages, who are coping with health limitations. A key component of the program is the real-world
+exposure gained with the more than 500 hours of clinical placement. An assortment of clinical experiences,
+strategically integrated into the curriculum, provide you with opportunities for hands-on learning to strengthen
+your clinical skills and foster professional growth. </P>
+<P>Graduates of this dual-trained program have the ability to support the delivery of both occupational therapy
+and physiotherapy services wherever they are offered. A graduate may find employment in the following
+environments: </P>
+<UL>
+<LI>hospitals </LI>
+<LI>rehabilitation centers </LI>
+<LI>private clinics </LI>
+<LI>home care </LI>
+<LI>schools </LI>
+<LI>assisted-living facilities </LI>
+<LI>long-term care </LI></UL>
+
+Admission Requirements
+<H3>College Eligibility</H3>
+<UL>
+<LI>Ontario Secondary School Diploma (OSSD) or equivalent </LI>
+<LI>Mature Student status (19 years of age or older and without a high school diploma at the start of the
+program). Eligibility may be determined by academic achievement testing for which a fee will be charged.
+</LI></UL>
+<H3>Program Eligibility </H3>
+<UL>
+<LI>English Grade 12 (ENG4C or equivalent). </LI>
+<LI>Mathematics Grade 11 (MBF3C or equivalent). </LI>
+<LI>Biology Grade 11 or 12. </LI>
+<LI>All applicants must complete an assessment of their knowledge and skills through the Test Centre, and pay an
+exam fee. Results from the Algonquin College Health Program Admissions Test (AC-HPAT) will be utilized to
+
+establish minimum eligibility and applicant ranking. The AC-HPAT can only be written once per academic cycle. For
+further information on the HPAT and how to book your assessment, please visit Algonquin`s Test Centre. </LI>
+<LI>Applicants with international transcripts must provide proof of the subject-specific requirements noted above
+and may be required to provide proof of language proficiency. Domestic applicants with international transcripts
+must be evaluated through the International Credential Assessment Service of Canada (ICAS) or World Education
+Services (WES). </LI>
+<LI>IELTS-International English Language Testing Service (Academic) Overall band of 6.0 with a minimum of 5.5 in
+each band; OR TOEFL-Internet-based (iBT)-overall 80, with a minimum of 20 in each component: Reading 20;
+Listening 20; Speaking 20; Writing 20; OR Duolingo English Test (DET) Overall 105, minimum of 105 in Literacy and
+85 in Production. </LI></UL>
+<P><STRONG>International Applicants:</STRONG> International applicants who meet the program eligibility
+requirements are required to complete preparatory courses (4 months in duration): Introduction to Canadian
+Health Studies (ICHS). Students who successfully complete the introduction will then proceed to their original
+health program of choice. The ICHS requires applicants to submit an academic IELTS score. </P>
+<P>Please click this link for more information: <A class=mceNoEditor
+href="https://www.algonquincollege.com/healthandcommunity/ICHS/" target=_blank
+mce_href="https://www.algonquincollege.com/healthandcommunity/ICHS"></A>https://www.algonquincollege.c
+om/healthandcommunity/ICHS/</A>.</P>
+<P><STRONG>Police Records Check Documentation:</STRONG><BR>
+Though not an admission requirement, applicants must note important information listed below regarding Police
+Records Check program requirements. </P>
+<P>Students must provide the College with a current Police Records Check for Service with the Vulnerable Sector
+(PRCSVS) prior to the deadline identified by the department and students are responsible for any associated costs.
+If this documentation is not submitted on time, students may not be placed and registration in the program will be
+jeopardized. If you register in the program without a clear PRCSVS and as a result are unable to participate in
+placement, you will not be able to graduate and will be asked to withdraw. </P>
+<P><STRONG>Field Placement Eligibility:</STRONG><BR>
+Field placements occur in first and second year of the program. </P>
+<P>Hospital and Field Placements/Outreach require Health and Safety, N95 Mask fit, WHMIS and OWHSA training.
+There are additional costs associated with training that should be anticipated by students which are not covered by
+tuition fees. </P>
+<P>To be eligible for placement, you must submit proof of Standard First Aid certification, CPR level C, PRCSVS, and
+complete immunizations through ParaMed and pay associated costs. ParaMed services are the third-party provider
+who collects all field placement documentation for the School of Health and Community Studies. </P>
+<P>Students may be expected to travel outside of their immediate area of residency. It is the student`s
+responsibility to arrange transportation and incur all costs associated with fieldwork placement. As well, there is a
+potential for evening and/or weekend labs. </P>
+<P>Should you require further information, please contact the Program Chair.</P>
+
+FEE Expenses
+<P>Tuition and related ancillary fees for this program can be viewed by using the Tuition and Fees Estimator tool
+at <A class=mceNoEditor href="https://www.algonquincollege.com/fee-estimator" target=_blank
+mce_href="https://www.algonquincollege.com/fee-estimator">www.algonquincollege.com/feeestimator</A>.</P>
+<P>Further information on fees can be found by visiting the Registrar`s Office website at <A class=mceNoEditor
+href="https://www.algonquincollege.com/ro" target=_blank
+mce_href="https://www.algonquincollege.com/ro">www.algonquincollege.com/ro</A>.</P>
+<P>Fees are subject to change. </P>
+<P>Additional program related expenses include: <BR>
+Books and supplies cost approximately $400 per year for the program.</P>
+
+Application Information
+<H3>OCCUPATIONAL THERAPIST ASSISTANT AND PHYSIOTHERAPY ASSISTANT
+<BR>
+Program Code 1623X01FWO</H3>
+<P>Applications to full-time day programs must be submitted with official transcripts showing completion of the
+academic admission requirements through: </P>
+<P>ontariocolleges.ca <BR>
+60 Corporate Court <BR>
+Guelph, Ontario N1G 5J3 <BR>
+1-888-892-2228 </P>
+<P>Students currently enrolled in an Ontario secondary school should notify their Guidance Office prior to their
+online application at <A class=mceNoEditor href="https://www.ontariocolleges.ca/" target=_blank
+mce_href="https://www.ontariocolleges.ca">www.ontariocolleges.ca</A>.</P>
+<P>Applications for Fall Term and Winter Term admission received by February 1 will be given equal consideration.
+Applications received after February 1 will be processed on a first-come, first-served basis as long as places are
+available. </P>
+
+<P>International applicants please visit this link for application<BR>
+process information: <A
+href="https://algonquincollege.my.site.com/myac360/s/">https://algonquincollege.my.site.com/myac360/s/</A>
+</P>
+<P>For further information on the admissions process, please visit: <BR>
+
+Admissions - Registrar's Office <A href="https://algonquincollege.com/ro/admissions/"
+mce_href="https://algonquincollege.com/ro/admissions/">https://algonquincollege.com/ro/admissions/</A>
+</P>
+
+Employment Opportunities
+<P>Graduates may find employment as an assistant to an occupational therapist or
+physiotherapist.</P><P>Graduates may find employment as an occupational therapist assistant/physiotherapist
+assistant (OTA/PTA), OTA, PTA, or a rehabilitation assistant.</P>
+
+Additional Information
+<P>Successful completion of medical and non-medical requirements is mandatory prior to starting any clinical
+experience. Requirements include Standard First Aid and CPR Level C certificate, Vulnerable Sector Police Check
+and up-to-date vaccination record. </P>
+<P>Students and graduates of this program are required to engage in various physical tasks to facilitate the
+rehabilitation of individuals with various needs. Prior to enrolling in the OTA/PTA program, it is important for
+students to understand and acknowledge the demands associated with the scope of the OTA/PTA profession.
+Physical demands can include the ability to assist individuals in moving from one surface to another, to aid them
+with walking, and support them while using mobility or adaptive equipment. It can also include the ability to
+operate mechanical equipment safely, move efficiently between different care areas, and recognize and respond
+appropriately to situations that pose potential risks to client safety. </P>
+<P>Individuals who have questions about these demands should contact the program coordinator to discuss how
+this may impact their ability to fully participate in the program.</P>
+If a program has co-op:
+<P><STRONG>CO-OP INFORMATION </STRONG><BR>
+Co-operative education (Co-op) allows students to integrate their classroom learning with a real-world
+experience through paid work terms. Two academic terms prior to the cooperative education work term,
+students are required to actively participate in and successfully complete the self-directed co-op course,
+readiness activities and workshops. </P>
+<P>Students must actively conduct a guided, self-directed job search and are responsible for securing
+approved program-related paid co-op employment. Students compete for co-op positions alongside
+students from Algonquin College and other Canadian and international colleges and universities.
+Algonquin College`s Co-op Department provides assistance in developing co-op job opportunities and
+guides the overall process, but does not guarantee that a student will obtain employment in a co-op work
+term. Co-op students may be required to relocate to take part in the co-op employment opportunities
+available in their industry and must cover all associated expenses; e.g., travel, work permits, visa
+applications, accommodation and all other incurred expenses. </P>
+<P>Co-op work terms are typically 14 weeks in duration and are completed during a term when students
+are not taking courses. For more information on your program`s co-op level(s), visit the courses tab on
+your program`s webpage. </P>
+
+<P>International students enrolled in a co-op program are required by Immigration, Refugees and
+Citizenship Canada (IRCC) to have a valid Co-op/Internship Work Permit prior to commencing their work
+term. Without this document International students are not legally eligible to engage in work in Canada
+that is part of an academic program. The Co-op/Internship Work Permit does not authorize international
+students to work outside the requirements of their academic program. </P>
+<P>For more information on co-op programs, the co-op work/study schedule, as well as general and
+program-specific co-op eligibility criteria, please visit <A class=mceNoEditor
+href="https://www.algonquincollege.com/coop-career-centre/" target=_blank
+mce_href="https://www.algonquincollege.com/coop-careercentre"></A>algonquincollege.com/coop.</A> </P>
+<P>Completion of the total number of co-op work terms listed under the courses section on the program
+page are mandatory for graduation. Co-op students must make every effort to remain on schedule and
+participate in co-op work terms as planned. Students who fail to complete co-op work terms as scheduled
+may be required to take an unscheduled break in their studies, resulting in a delay in graduation in order
+to complete their co-op at a later date. Taking an unscheduled break in studies can impact an
+international student`s immigration status, including, in most cases, the ability to work. International
+students are advised to consult with the International Education Centre to understand the potential
+implications of unscheduled breaks at <A class=mceNoEditor
+href="https://www.algonquincollege.com/international/student-handouts/scheduled-unscheduledbreaks/" target=_blank mce_href="https://www.algonquincollege.com/international/studenthandouts/scheduled-unscheduled-breaks"></A>www.algonquincollege.com/international/studenthandouts/scheduled-unscheduled-</A> </P>
+
+Learning Outcomes
+<P>The graduate has reliably demonstrated the ability to: </P>
+<OL>
+<LI>Communicate appropriately and effectively, through verbal, nonverbal, written and electronic means, with
+clients, their significant others, occupational therapists, physiotherapists, and members of the interdisciplinary
+health care team and others. </LI>
+<LI>Participate in the effective functioning of interdisciplinary health care teams to optimize client physical and
+occupational functions. </LI>
+<LI>Establish, develop, maintain, and conclude client-centred, therapeutic relationships. </LI>
+<LI>Promote a safe environment that prevents or minimizes potential physical or mental harm to the client,
+therapist assistant and others. </LI>
+<LI>Practice in a legal, ethical, and professional manner within the role of a therapist assistant. </LI>
+<LI>Document client records in a thorough, objective, accurate, and timely manner within the role of the therapist
+assistant. </LI>
+<LI>Engage in reflective practice and ongoing professional development activities to maintain and enhance
+competence. </LI>
+<LI>Perform the roles and responsibilities of the therapist assistant effectively through the application of relevant
+knowledge of health sciences, psychosocial sciences, health conditions, resource management, and clinical
+procedures. </LI>
+
+<LI>Contribute to the occupational therapist`s or physiotherapist`s assessment of the client and the development,
+implementation and modification of intervention/treatment plans. </LI>
+<LI>Maximize the client`s occupational performance by accurately and safely implementing the interventions, and
+related tasks under the direction and supervision of the occupational therapist. </LI>
+<LI>Maximize the client`s physical function by accurately and safely implementing the interventions, and related
+tasks under the direction and supervision of the physiotherapist. </LI>
+<LI>Identify and apply discipline-specific practices that contribute to the local and global community through social
+responsibility, economic commitment and environmental stewardship. </LI></OL>
+
+
